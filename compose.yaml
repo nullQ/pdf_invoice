@@ -1,0 +1,19 @@
+services:
+  invoice:
+    build: .
+    image: pdf-invoice:3.0.2
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      INVOICE_USER: ${INVOICE_USER:-invoice}
+      SPRING_SECURITY_USER_PASSWORD: ${INVOICE_PASSWORD:?Set a strong INVOICE_PASSWORD in .env}
+      TZ: Europe/Berlin
+    volumes:
+      - ./data:/data
+    restart: unless-stopped
+    init: true
+    mem_limit: 4g
+    cpus: 2
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    pids_limit: 256

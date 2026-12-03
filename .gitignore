@@ -1,0 +1,13 @@
+**/target/
+.env
+*.log
+data/jobs/**
+data/registry/**
+data/pdf/**
+data/logs/**
+!data/jobs/.gitkeep
+!data/pdf/.gitkeep
+!data/logs/.gitkeep
+# Private invoice material; avoid accidentally publishing customer and bank data.
+data/xlsx/**
+sample/**

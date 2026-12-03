@@ -1,0 +1,14 @@
+javac 21.0.12.1
+LibreOffice 25.2.3.2 520(Build:2)
+
+PASS blocked missing service date: Leistungsdatum (B18) required; confirm the actual service date
+PASS blocked gross mismatch: Gross total mismatch
+PASS blocked VAT mismatch: Invalid or inconsistent VAT total: ? 1.061,16
+PASS blocked invalid date: Date must be dd.MM.yyyy: 31.02.2026
+PASS blocked future service date relative to issue: Advance payments are not supported
+PASS generated test XML, temporary workbook, PDF/A-3 input: /tmp/v302test/invoice.pdf
+Pages:           1
+Page size:       595.304 x 841.89 pts (A4)
+   <pdfaid:part>3</pdfaid:part>
+   <pdfaid:conformance>B</pdfaid:conformance>
+Full Maven, PDFBox and Mustang integration not tested. Windows scripts not executed.
